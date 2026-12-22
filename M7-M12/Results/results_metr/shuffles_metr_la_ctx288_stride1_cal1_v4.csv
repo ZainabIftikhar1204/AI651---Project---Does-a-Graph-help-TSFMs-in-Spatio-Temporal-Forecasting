@@ -1,0 +1,4 @@
+horizon,road graph MAE (mean ± std),shuffled MAE (mean ± std),shuffled MAE (min to max),shuffles beaten by road graph
+15 min,2.915 ± 0.006 (5 runs),2.955 ± 0.008,2.941 to 2.966,10/10
+30 min,3.379 ± 0.008 (5 runs),3.407 ± 0.011,3.394 to 3.426,10/10
+60 min,3.966 ± 0.039 (5 runs),3.962 ± 0.028,3.927 to 4.014,4/10

@@ -1,0 +1,9 @@
+model,MAE 15 min,gain 15 min,MAE 30 min,gain 30 min,MAE 60 min,gain 60 min
+M2 Bolt + GAT (road graph),15.459,+0.008 (+0.1%),16.319,-0.080 (-0.5%),17.688,+0.012 (+0.1%)
+M3 Bolt + GAT (shuffled graph),15.437,+0.029 (+0.2%),16.199,+0.040 (+0.2%),17.522,+0.178 (+1.0%)
+M4 Bolt + GAT (self-loops only),15.389,+0.077 (+0.5%),16.216,+0.023 (+0.1%),17.675,+0.024 (+0.1%)
+M5 Bolt + neighbour averaging (road graph),15.487,-0.020 (-0.1%),16.325,-0.086 (-0.5%),17.713,-0.013 (-0.1%)
+M9 Bolt + GAT (error-correlation graph),15.53,-0.063 (-0.4%),16.353,-0.114 (-0.7%),17.392,+0.307 (+1.7%)
+M10 Bolt + GAT (road + error-correlation graph),15.561,-0.094 (-0.6%),16.468,-0.229 (-1.4%),17.808,-0.108 (-0.6%)
+"M11 Bolt + GAT (learned graph, top-13)",15.487,-0.020 (-0.1%),16.335,-0.096 (-0.6%),17.575,+0.125 (+0.7%)
+M12 Bolt + dense learned graph (Graph WaveNet style),15.507,-0.041 (-0.3%),16.311,-0.072 (-0.4%),17.448,+0.252 (+1.4%)
